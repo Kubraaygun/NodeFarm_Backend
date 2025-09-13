@@ -13,11 +13,11 @@
         box-sizing: inherit;
       }
       html {
-        font-size: 10px;
+        font-size: 62.5%;
         box-sizing: border-box;
       }
       body {
-        padding: 20px 40px 10px;
+        padding: 20px 50px 10px;
         background: linear-gradient(to bottom right, #ffd6e0, #ffe4b5);
         min-height: 100vh;
         font-family: sans-serif;
@@ -31,6 +31,27 @@
         position: relative;
         word-spacing: 3px;
       }
+      h1::before {
+        content: "";
+        display: block;
+        height: 85%;
+        width: 50%;
+        max-width: 500px;
+        min-width: 350px;
+        background: linear-gradient(
+          to bottom,
+          #f0bdc9,
+          /* canlı pembe */ #f8ebc3
+        );
+        position: absolute;
+        z-index: -1;
+        left: 50%;
+        top: 50%;
+        opacity: 0.7;
+        transform: translate(-50%, -50%);
+        border-radius: 15px;
+      }
+
       .container {
         width: 100%;
         margin: 0 auto;
@@ -49,9 +70,13 @@
       .card__emoji {
         font-size: 5.5rem;
         line-height: 1.2;
-        padding: 1.5rem 6rem 1rem 2rem;
+        padding: 1.5rem 6rem 0.5rem 1.5rem;
         transform: skewX(10deg);
         letter-spacing: -4rem;
+      }
+      .card__title {
+        font-size: 1.8rem;
+        transform: skewX(10deg);
       }
       .card__title-box {
         background: linear-gradient(to bottom, #ffd6e0, #ffe4b5);
@@ -61,7 +86,7 @@
         padding: 0 3rem;
       }
       .card__details {
-        display: block;
+        display: flex;
       }
       .card__detail-box {
         align-self: stretch;
@@ -113,6 +138,29 @@
       .card__link:hover,
       .card__link:active {
         background-color: #f6ddb2;
+      }
+      .card__link span {
+        transform: skewX(20deg);
+      }
+
+      .card:hover {
+        transform: skewX(-20deg) scale(1.08);
+        box-shadow: 0 3rem 8rem 2rem rgba(0, 0, 0, 0.15);
+        transition: 0.3s all;
+      }
+
+      .emoji-left {
+        font-size: 2rem;
+        margin-right: 1rem;
+      }
+
+      .emoji-right {
+        font-size: 2rem;
+        margin-left: 1rem;
+      }
+
+      .not-organic {
+        display: none;
       }
     </style>
   </head>

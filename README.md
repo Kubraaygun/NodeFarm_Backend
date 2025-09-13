@@ -1,28 +1,17 @@
-# NodeFarm_Backend
+# NodeFarm
 
-{
-"name": "nodejs_api",
-"version": "1.0.0",
-"description": "Bu paket NodeJS'in sunucu özelliklerini görmek için geliştirilmiştir.",
-//main,projenin ana dosyasinin hangi dosya oldugunu belirler
-"main": "index.js",
+Node.js kullanarak basit bir backend uygulaması hazırladım. Amaç, JSON verisi üzerinden ürünleri listelemektir.
 
-//projemizde uzun kodlari her seferinde kendimiz yazmak yerine buraya bir kez yazar ve
-burada belirttigimiz takma isimlerle cagiririz..
-"scripts": {
-"test": "echo \"Error: no test specified\" && exit 1"
-},
-"keywords": [
-"nodejs",
-"api",
-"server",
-"backend"
-],
-"author": "kubraaygun",
-"license": "ISC"
-}
+Node.js, JavaScript’in sunucuda çalışmasını sağlayan bir platformdur. Bu proje ise HTTP modülü kullanılarak oluşturulmuş basit bir sunucu örneğidir.
 
-npm (node package manager) i(install)
-npm i
+## Özellikler
 
-##
+- JSON ile ürünleri listeleme
+- Ürün detay sayfası
+- HTML şablonlarını dinamik olarak güncelleme
+
+## Kullanılan Teknolojiler
+
+- Node.js (native HTTP modülü)
+- HTML / CSS
+- JSON veri kaynağı

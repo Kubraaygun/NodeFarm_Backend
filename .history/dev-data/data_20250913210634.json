@@ -1,0 +1,90 @@
+[
+  {
+    "id": 0,
+    "productName": "Keçi Peyniri",
+    "image": "🧀",
+    "from": "Portekiz",
+    "nutrients": "A Vitamini, Kalsiyum",
+    "quantity": "250g",
+    "price": "10.00",
+    "organic": false,
+    "description": "Keçi peyniri, keçi sütünden yapılan bir peynirdir. Kendine özgü tadı ve aromasıyla bilinir."
+  },
+  {
+    "id": 1,
+    "productName": "Taze Havuç",
+    "image": "🥕",
+    "from": "Fransa",
+    "nutrients": "B Vitamini, K Vitamini",
+    "quantity": "28 🥕",
+    "price": "20.00",
+    "organic": true,
+    "description": "Taze havuç, sağlıklı bir atıştırmalıktır ve birçok yemeğe lezzet katar."
+  },
+  {
+    "id": 3,
+    "productName": "Taze Havuç",
+    "image": "🥕",
+    "from": "Fransa",
+    "nutrients": "B Vitamini, K Vitamini",
+    "quantity": "28 🥕",
+    "price": "20.00",
+    "organic": true,
+    "description": "Taze havuç, sağlıklı bir atıştırmalıktır ve birçok yemeğe lezzet katar."
+  },
+  {
+    "id": 4,
+    "productName": "Zeytinyağı",
+    "image": "🫒",
+    "from": "İtalya",
+    "nutrients": "E Vitamini, Sağlıklı Yağlar",
+    "quantity": "500ml",
+    "price": "35.00",
+    "organic": true,
+    "description": "Soğuk sıkım zeytinyağı, Akdeniz mutfağının vazgeçilmezidir."
+  },
+  {
+    "id": 5,
+    "productName": "Çilek",
+    "image": "🍓",
+    "from": "Türkiye",
+    "nutrients": "C Vitamini, Antioksidan",
+    "quantity": "500g",
+    "price": "25.00",
+    "organic": true,
+    "description": "Taze çilek, tatlılar ve içecekler için ideal bir meyvedir."
+  },
+  {
+    "id": 6,
+    "productName": "Badem",
+    "image": "🌰",
+    "from": "ABD",
+    "nutrients": "E Vitamini, Magnezyum",
+    "quantity": "200g",
+    "price": "40.00",
+    "organic": false,
+    "description": "Kavrulmuş badem, sağlıklı bir atıştırmalık ve enerji kaynağıdır."
+  },
+  {
+    "id": 7,
+    "productName": "Yoğurt",
+    "image": "🥛",
+    "from": "Yunanistan",
+    "nutrients": "Protein, Kalsiyum",
+    "quantity": "1kg",
+    "price": "15.00",
+    "organic": true,
+    "description": "Geleneksel yoğurt, probiyotik açısından zengindir."
+  },
+  {
+    "id": 8,
+    "productName": "Elma",
+    "image": "🍎",
+    "from": "Polonya",
+    "nutrients": "C Vitamini, Lif",
+    "quantity": "1kg",
+    "price": "12.00",
+    "organic": true,
+    "description": "Kırmızı elma, tatlı ve sulu yapısıyla bilinir."
+  }
+]
