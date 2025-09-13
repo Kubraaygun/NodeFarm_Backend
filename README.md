@@ -15,3 +15,7 @@ Node.js, JavaScript’in sunucuda çalışmasını sağlayan bir platformdur. Bu
 - Node.js (native HTTP modülü)
 - HTML / CSS
 - JSON veri kaynağı
+
+## Ekran Görüntüsü
+
+![](./gif/NodeFarm.gif)

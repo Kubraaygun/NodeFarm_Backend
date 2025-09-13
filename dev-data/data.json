@@ -23,14 +23,14 @@
   },
   {
     "id": 3,
-    "productName": "Taze Havuç",
-    "image": "🥕",
-    "from": "Fransa",
-    "nutrients": "B Vitamini, K Vitamini",
-    "quantity": "28 🥕",
-    "price": "20.00",
+    "productName": "Brokoli",
+    "image": "🥦",
+    "from": "Hollanda",
+    "nutrients": "C Vitamini, K Vitamini",
+    "quantity": "500g",
+    "price": "18.00",
     "organic": true,
-    "description": "Taze havuç, sağlıklı bir atıştırmalıktır ve birçok yemeğe lezzet katar."
+    "description": "Taze brokoli, sağlıklı ve vitamin açısından zengindir."
   },
   {
     "id": 4,
@@ -78,13 +78,13 @@
   },
   {
     "id": 8,
-    "productName": "Elma",
-    "image": "🍎",
-    "from": "Polonya",
+    "productName": "Kivi",
+    "image": "🥝",
+    "from": "Yeni Zelanda",
     "nutrients": "C Vitamini, Lif",
-    "quantity": "1kg",
-    "price": "12.00",
+    "quantity": "6 adet",
+    "price": "22.00",
     "organic": true,
-    "description": "Kırmızı elma, tatlı ve sulu yapısıyla bilinir."
+    "description": "Kivi, tatlı ve ekşi lezzetiyle sağlıklı bir meyvedir."
   }
 ]
